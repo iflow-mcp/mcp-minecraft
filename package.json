@@ -1,5 +1,5 @@
 {
-  "name": "mcp-minecraft",
+  "name": "@iflow-mcp/mcp-minecraft",
   "version": "1.0.34",
   "type": "module",
   "main": "index.js",
